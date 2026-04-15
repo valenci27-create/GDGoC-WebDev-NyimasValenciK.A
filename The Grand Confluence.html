@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The Grand Confluence</title>
+
+<link rel="stylesheet" href="The Grand Confluencestyle.css">
+
+<!-- FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<!-- AOS -->
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css"/>
+</head>
+<body>
+
+<!--header-->
+<header>
+
+    <input type="checkbox" name="" id="toggler">
+    <label for="toggler" class="fas fa-bars"></label>
+    <a href="#" class="logo"> The Grand Confluence </a>
+    <nav class="navbar">
+        <a href="#Home">Home</a>
+        <a href="#About">About</a>
+        <a href="#Info">Experience</a>
+        <a href="#Register">Register</a>
+    </nav>
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+</header>
+
+<!--home-->
+<section id="home" class="hero glass">
+    <div class="content">
+    <h1 data-aos="fade-up">The Grand Confluence</h1>
+    <p data-aos="fade-up">Where Elegance Meets Timeless Performance</p>
+    <button onclick="scrollToRegister()" data-aos="fade-up">Reserve Your Seat</button>
+    <div id="countdown"></div>
+    </div>
+</section>
+
+<!--about-->
+<section id="About" class="About">
+    <h2 data-aos="fade-up">About The Event</h2>
+    <p data-aos="fade-up">
+    The Grand Confluence is a refined celebration of art and elegance, where ballet, classical music, 
+    and visual storytelling unite on one magnificent stage. Every element is thoughtfully designed from 
+    graceful performances to captivating lighting and atmosphere creating a truly immersive experience.
+    </p>
+    <p data-aos="fade-up">
+    Blending timeless style with modern creativity, the event invites audiences to feel the harmony of 
+    movement and sound in a setting of pure sophistication. The Grand Confluence is more than a 
+    performance it is a moment of beauty, emotion, and unforgettable artistry.
+    </p>
+</section>
+
+<!--info-->
+<section id="Info" class="Info">
+    <h2 data-aos="fade-up">The Experience</h2>
+
+    <div class="info-container">
+        <div class="card glass" data-aos="zoom-in">
+            <h3>🎻 Live Orchestra</h3>
+            <p>Performance musik klasik langsung</p>
+        </div>
+
+        <div class="card glass" data-aos="zoom-in">
+            <h3>✨ Elegant Stage</h3>
+            <p>Panggung megah & dramatis</p>
+        </div>
+
+        <div class="card glass" data-aos="zoom-in">
+            <h3>🥂 VIP Experience</h3>
+            <p>Layanan eksklusif premium</p>
+        </div>
+    </div>
+</section>
+
+<!--reges & book-->
+<section id="Register" class="Register">
+    <h2 data-aos="fade-up">Secure Your Invitation</h2>
+
+    <form id="form">
+        <input type="text" id="name" placeholder="Your Name">
+        <input type="email" id="email" placeholder="Your Email">
+
+        <select id="ticket">
+            <option value="">Select Ticket</option>
+            <option value="VIP">VIP - Rp500.000</option>
+            <option value="Regular">Regular - Rp200.000</option>
+        </select>
+
+        <button type="submit">Pay & Join</button>
+    </form>
+</section>
+
+<!--footer-->
+<footer>
+    <p>© 2026 The Grand Confluence — Crafted with Elegance</p>
+</footer>
+
+<!--js-->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="The Grand Confluencescript.js"></script>
+
+</body>
+</html>
